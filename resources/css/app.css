@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Components Layer */
+@layer components {
+
+  /* Custom container (optional override) */
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8;
+    max-width: 1450px;
+  }
+
+  /* Brand helper classes (only if you REALLY need shortcuts) */
+  .brand-text {
+    @apply text-brand;
+  }
+
+  .brand-bg {
+    @apply bg-brand;
+  }
+
+  .brand-border {
+    @apply border border-brand;
+  }
+
+  /* Button Component */
+  .btn-brand {
+    @apply bg-brand text-white hover:bg-brand-dark transition-colors duration-200;
+  }
+
+}
